@@ -1,0 +1,2 @@
+1. Fine Tunned ViT base (12 layers) model on AQUA20 underwater dataset. (0.80)
+2. Drop Layers by finding the cosine similarity matrix between Layers at one Go.
